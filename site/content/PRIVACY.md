@@ -1,12 +1,15 @@
 # Mouse on Phone privacy policy
 
-**Effective November 27, 2026**
+**Updated December 4, 2026**
 **Publisher:** Thribhuvan Kumar (individual developer)
 
 ## Summary
 
 Mouse on Phone does not sell personal data or use it for advertising or cross-app tracking. It uses
-PostHog in the EU for product analytics from the Mac companion. The iPhone App Store app runs without product analytics or session replay. Control traffic
+PostHog in the EU for product analytics from the Mac companion and, starting with version 1.2026.075,
+the iPhone app. Version 1.2026.074 of the iPhone app does not use product analytics. Starting with
+version 1.2026.075, the apps also use Sentry for crash and performance diagnostics. They do not use
+PostHog session replay. Control traffic
 moves between your paired devices over your local network, a VPN such as Tailscale, or Bluetooth.
 For agent alerts while the app is closed, an operator-run relay forwards a bounded notification
 preview to Apple Push Notification service.
@@ -32,7 +35,8 @@ preview to Apple Push Notification service.
 | Bluetooth | Your iPhone acts as a keyboard and mouse for an iPad you pair it with | Not stored |
 | Apple TV remote input, including what you type | From your iPhone to an Apple TV you pair with a PIN, encrypted, over your local network | Not stored |
 | Crash reports (from Apple's MetricKit) | Stay on your device | Until you share them with us, by your choice |
-| Mac product interaction events, screen names, platform, approximate location from the network address when available, and a random device identifier | PostHog EU cloud, for product analytics from the Mac companion | The project uses PostHog's 12-month default retention setting for analytics events. The random ID remains in the device's Keychain until its item is removed |
+| Crash reports, app unresponsiveness and technical details about the app and device, starting with version 1.2026.075 | Sentry, to diagnose app failures and performance | Sentry retains reports under its [data retention policy](https://docs.sentry.io/security-legal-pii/security/data-retention-periods/) |
+| Product interaction events, screen names, platform, and a random device identifier | PostHog EU cloud, for product analytics from the Mac and, starting with version 1.2026.075, the iPhone | The project uses PostHog's 12-month default retention setting for analytics events. The random ID remains in the device's Keychain until its item is removed |
 | APNs device token, agent notification routing IDs, agent source, request type and fingerprint, Mac label with a stable ID suffix, source scope, short session context, and request preview | From your Mac to the private notification relay and Apple Push Notification service, to alert your iPhone | The relay keeps the token while the pairing renews it, removes it on revocation or after seven days without renewal, and keeps delivery IDs for up to seven days. It does not store alert text |
 | IDs for an unresolved agent response | On your iPhone, with complete file protection, so an app restart cannot silently send another response to the same request | Until the Mac reports that the request is handled or you verify the current request and allow another response; response text is not stored in this record |
 | Numbered Siri agent review, including the request details Siri read to you | In this iPhone's device-only Keychain, after local device authentication | Replaced before each review; its actions expire after two minutes |
@@ -46,6 +50,7 @@ Mac activity explanations use Apple's on-device system model when available on m
 
 - No advertising or cross-app tracking.
 - Product analytics events do not include trackpad input, typed text, agent messages, commands or Mac screen images.
+- Starting with version 1.2026.075, the apps ask PostHog not to determine location from the network address. Earlier Mac versions may use approximate location.
 - No transfer of control traffic to us. Agent notification previews pass through the operator-run relay and Apple Push Notification service when closed-app alerts are configured.
 - An on-device note and detected action use the coding model installed on the iPhone. The app downloads the model weights once. It does not send the command or model output to a model service. Model output cannot approve a command.
 

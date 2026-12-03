@@ -23,9 +23,9 @@
 </header>
 <main class="document">
 <h1 id="mouse-on-phone-privacy-policy">Mouse on Phone privacy policy</h1>
-<p><strong>Effective November 27, 2026</strong> <strong>Publisher:</strong> Thribhuvan Kumar (individual developer)</p>
+<p><strong>Updated December 4, 2026</strong> <strong>Publisher:</strong> Thribhuvan Kumar (individual developer)</p>
 <h2 id="summary">Summary</h2>
-<p>Mouse on Phone does not sell personal data or use it for advertising or cross-app tracking. It uses PostHog in the EU for product analytics from the Mac companion. The iPhone App Store app runs without product analytics or session replay. Control traffic moves between your paired devices over your local network, a VPN such as Tailscale, or Bluetooth. For agent alerts while the app is closed, an operator-run relay forwards a bounded notification preview to Apple Push Notification service.</p>
+<p>Mouse on Phone does not sell personal data or use it for advertising or cross-app tracking. It uses PostHog in the EU for product analytics from the Mac companion and, starting with version 1.2026.075, the iPhone app. Version 1.2026.074 of the iPhone app does not use product analytics. Starting with version 1.2026.075, the apps also use Sentry for crash and performance diagnostics. They do not use PostHog session replay. Control traffic moves between your paired devices over your local network, a VPN such as Tailscale, or Bluetooth. For agent alerts while the app is closed, an operator-run relay forwards a bounded notification preview to Apple Push Notification service.</p>
 <h2 id="what-mouse-on-phone-handles-and-where">What Mouse on Phone handles, and where</h2>
 <table>
 <colgroup>
@@ -127,8 +127,13 @@
 <td>Until you share them with us, by your choice</td>
 </tr>
 <tr>
-<td>Mac product interaction events, screen names, platform, approximate location from the network address when available, and a random device identifier</td>
-<td>PostHog EU cloud, for product analytics from the Mac companion</td>
+<td>Crash reports, app unresponsiveness and technical details about the app and device, starting with version 1.2026.075</td>
+<td>Sentry, to diagnose app failures and performance</td>
+<td>Sentry retains reports under its <a href="https://docs.sentry.io/security-legal-pii/security/data-retention-periods/">data retention policy</a></td>
+</tr>
+<tr>
+<td>Product interaction events, screen names, platform, and a random device identifier</td>
+<td>PostHog EU cloud, for product analytics from the Mac and, starting with version 1.2026.075, the iPhone</td>
 <td>The project uses PostHog’s 12-month default retention setting for analytics events. The random ID remains in the device’s Keychain until its item is removed</td>
 </tr>
 <tr>
@@ -168,6 +173,7 @@
 <ul>
 <li>No advertising or cross-app tracking.</li>
 <li>Product analytics events do not include trackpad input, typed text, agent messages, commands or Mac screen images.</li>
+<li>Starting with version 1.2026.075, the apps ask PostHog not to determine location from the network address. Earlier Mac versions may use approximate location.</li>
 <li>No transfer of control traffic to us. Agent notification previews pass through the operator-run relay and Apple Push Notification service when closed-app alerts are configured.</li>
 <li>An on-device note and detected action use the coding model installed on the iPhone. The app downloads the model weights once. It does not send the command or model output to a model service. Model output cannot approve a command.</li>
 </ul>

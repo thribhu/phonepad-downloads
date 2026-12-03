@@ -177,7 +177,7 @@ Open Mouse on Phone on the Mac and click **Revoke** next to the iPhone. If you w
 <details>
 <summary>Does Mouse on Phone require an account or collect my data?</summary>
 
-You do not need a Mouse on Phone account. The public release has no ads, analytics, or cross-app tracking. Your keyboard input and Mac screen images travel over an encrypted connection between your paired devices. Crash reports stay on your device until you choose to share them. Read the [privacy policy](../privacy/) for details.
+You do not need a Mouse on Phone account. The Mac companion uses PostHog for product analytics. iPhone version 1.2026.074 does not use product analytics; starting with version 1.2026.075, the iPhone app also uses PostHog. Starting with version 1.2026.075, the apps use Sentry for crash and performance diagnostics. Apple MetricKit crash reports stay on your device until you choose to share them. The apps do not use personal data for advertising or cross-app tracking. Your keyboard input and Mac screen images travel over an encrypted connection between your paired devices. Read the [privacy policy](../privacy/) for details.
 
 </details>
 

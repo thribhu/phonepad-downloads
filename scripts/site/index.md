@@ -79,5 +79,5 @@ If **Test Tailscale Pairing** is unavailable, use the [same Wi-Fi setup](#setup)
 - Live View and a second display for your Mac.
 - Bluetooth mouse and keyboard control for your iPad.
 
-The public release has no analytics or cross-app tracking. Read the [privacy policy](privacy/) and [support guide](support/).
+The Mac companion uses product analytics. Starting with version 1.2026.075, the iPhone app uses analytics and the apps use crash and performance diagnostics. Read the [privacy policy](privacy/) and [support guide](support/).
 :::

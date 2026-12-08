@@ -10,7 +10,7 @@ from pathlib import Path
 
 APP_ID = 6824015332
 REPOSITORY = "thribhu/phonepad-downloads"
-MAC_TAG = "v1.2026.074"
+MAC_TAG = "v1.2026.077"
 
 
 def read_json(url, token=None):

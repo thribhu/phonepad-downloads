@@ -1,14 +1,14 @@
 {
   "ios": {
-    "version": "1.0",
+    "version": "1.2026.075",
     "url": "https://apps.apple.com/app/id6824015332",
-    "released": "2026-11-06"
+    "released": "2026-12-06"
   },
   "mac": {
-    "version": "1.2026.074",
-    "url": "https://github.com/thribhu/phonepad-downloads/releases/tag/v1.2026.074",
-    "released": "2026-11-26",
-    "download": "https://github.com/thribhu/phonepad-downloads/releases/download/v1.2026.074/Mouse-on-Phone.zip",
-    "prerelease": true
+    "version": "1.2026.077",
+    "url": "https://github.com/thribhu/phonepad-downloads/releases/tag/v1.2026.077",
+    "released": "2026-12-08",
+    "download": "https://github.com/thribhu/phonepad-downloads/releases/download/v1.2026.077/Mouse-on-Phone.zip",
+    "prerelease": false
   }
 }

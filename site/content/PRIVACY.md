@@ -1,6 +1,6 @@
 # Mouse on Phone privacy policy
 
-**Updated December 4, 2026**
+**Updated December 9, 2026**
 **Publisher:** Thribhuvan Kumar (individual developer)
 
 ## Summary
@@ -35,7 +35,7 @@ preview to Apple Push Notification service.
 | Bluetooth | Your iPhone acts as a keyboard and mouse for an iPad you pair it with | Not stored |
 | Apple TV remote input, including what you type | From your iPhone to an Apple TV you pair with a PIN, encrypted, over your local network | Not stored |
 | Crash reports (from Apple's MetricKit) | Stay on your device | Until you share them with us, by your choice |
-| Crash reports, app unresponsiveness and technical details about the app and device, starting with version 1.2026.075 | Sentry, to diagnose app failures and performance | Sentry retains reports under its [data retention policy](https://docs.sentry.io/security-legal-pii/security/data-retention-periods/) |
+| Crash reports, app unresponsiveness and technical details about the app and device, starting with version 1.2026.075. Reports may include a device or app identifier and approximate location, such as city, region and country | Sentry, to diagnose app failures and performance | Sentry retains reports under its [data retention policy](https://docs.sentry.io/security-legal-pii/security/data-retention-periods/) |
 | Product interaction events, screen names, platform, and a random device identifier | PostHog EU cloud, for product analytics from the Mac and, starting with version 1.2026.075, the iPhone | The project uses PostHog's 12-month default retention setting for analytics events. The random ID remains in the device's Keychain until its item is removed |
 | APNs device token, agent notification routing IDs, agent source, request type and fingerprint, Mac label with a stable ID suffix, source scope, short session context, and request preview | From your Mac to the private notification relay and Apple Push Notification service, to alert your iPhone | The relay keeps the token while the pairing renews it, removes it on revocation or after seven days without renewal, and keeps delivery IDs for up to seven days. It does not store alert text |
 | IDs for an unresolved agent response | On your iPhone, with complete file protection, so an app restart cannot silently send another response to the same request | Until the Mac reports that the request is handled or you verify the current request and allow another response; response text is not stored in this record |

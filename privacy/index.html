@@ -132,7 +132,7 @@
 <td>Sentry retains reports under its <a href="https://docs.sentry.io/security-legal-pii/security/data-retention-periods/">data retention policy</a></td>
 </tr>
 <tr>
-<td>Product interaction events, screen names, platform, and a random device identifier</td>
+<td>Product interaction events, screen names, platform, and a random device identifier. Events may include repeated-tap coordinates and control labels</td>
 <td>PostHog EU cloud, for product analytics from the Mac and, starting with version 1.2026.075, the iPhone</td>
 <td>The project uses PostHog’s 12-month default retention setting for analytics events. The random ID remains in the device’s Keychain until its item is removed</td>
 </tr>
@@ -172,7 +172,7 @@
 <h2 id="what-we-do-not-do">What we do not do</h2>
 <ul>
 <li>No advertising or cross-app tracking.</li>
-<li>Product analytics events do not include trackpad input, typed text, agent messages, commands or Mac screen images.</li>
+<li>Product analytics may include repeated taps, their screen coordinates and control labels. We do not intentionally add typed text, agent messages, commands or Mac screen images to analytics events.</li>
 <li>Starting with version 1.2026.075, the apps ask PostHog not to determine location from the network address. Earlier Mac versions may use approximate location.</li>
 <li>No transfer of control traffic to us. Agent notification previews pass through the operator-run relay and Apple Push Notification service when closed-app alerts are configured.</li>
 <li>An on-device note and detected action use the coding model installed on the iPhone. The app downloads the model weights once. It does not send the command or model output to a model service. Model output cannot approve a command.</li>
